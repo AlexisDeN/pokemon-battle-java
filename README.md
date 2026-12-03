@@ -1,4 +1,4 @@
-@"
+
 #  Simulador de Batallas Pokémon (Java POO & Patrones de Diseño)
 
 Sistema de combate por turnos desarrollado en **Java** aplicando principios de Programación Orientada a Objetos, arquitectura modular por paquetes y el patrón de diseño creacional **Factory Method**.
